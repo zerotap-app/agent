@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest a tool or a change
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like to do that you can't do now?
+    validations:
+      required: true

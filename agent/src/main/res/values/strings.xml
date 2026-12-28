@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">zerotap agent</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <!-- Consent -->
+    <string name="consent_title">Accessibility service consent</string>
+    <string name="consent_about">zerotap agent is a companion app that lets zerotap control this device. It uses Android\'s Accessibility Service API to read and interact with your screen.</string>
+    <string name="consent_uses_title">What the accessibility service is used for</string>
+    <string name="consent_use_read">Reading screen content (text and UI elements)</string>
+    <string name="consent_use_touch">Performing touch gestures on screen</string>
+    <string name="consent_use_navigate">Navigation (back, home, recent apps)</string>
+    <string name="consent_use_type">Entering text into fields and forms</string>
+    <string name="consent_use_launch">Launching apps and services</string>
+    <string name="consent_data_title">How your data is processed</string>
+    <string name="consent_data">zerotap agent reads the screen, as text or as a screenshot, only when the zerotap app or an AI app you connected asks for it, and passes it to that app.\n\nzerotap agent does not send anything to AI providers itself, does not store your screens and has no analytics.\n\nThe app that receives the screen may send it to the AI provider you chose there. That app\'s privacy policy applies.</string>
+    <string name="consent_responsibility_title">Your responsibility</string>
+    <string name="consent_responsibility">AI can make mistakes. You are responsible for the tasks you give it. Keep an eye on it when it comes to payments, messages and anything you can\'t undo.</string>
+    <string name="consent_accept">I understand and accept that this app uses the Accessibility Service to read and control my device on my behalf, and that it passes what is on my screen to the zerotap app and to any AI app I connect.</string>
+    <string name="consent_continue">Continue</string>
+
+    <!-- Turning the service on -->
+    <string name="setup_step">Step %1$d of %2$d</string>
+    <string name="setup_try_title">Open accessibility settings</string>
+    <string name="setup_try_about">Android first has to show its notice about restricted settings. You can allow them in the next step.</string>
+    <string name="setup_open_accessibility">Open accessibility settings</string>
+    <string name="setup_tap_agent">Tap zerotap agent, on some phones under Installed apps</string>
+    <string name="setup_close_notice">Close the notice about the restricted setting</string>
+    <string name="setup_come_back">Come back here</string>
+    <string name="setup_allow_title">Allow restricted settings</string>
+    <string name="setup_allow_about">Android asks for this once, because zerotap agent was not installed from Google Play.</string>
+    <string name="setup_open_info">Open app info</string>
+    <string name="setup_tap_dots">Tap the three dots at the top</string>
+    <string name="setup_choose_allow">Choose Allow restricted settings</string>
+    <string name="setup_confirm">Confirm with your fingerprint or PIN</string>
+    <string name="setup_on_title">Turn on zerotap agent</string>
+    <string name="setup_on_about">zerotap can then read the screen and operate this phone.</string>
+    <string name="setup_turn_on">Turn it on and confirm</string>
+    <string name="setup_stuck_title">zerotap agent is still off</string>
+    <string name="setup_stuck_about">If Android does not let you turn it on, allow restricted settings first and try again.</string>
+    <string name="setup_stuck_action">Go to step 2</string>
+
+    <!-- Main screen -->
+    <string name="status_on">On. zerotap can read the screen and operate this phone.</string>
+    <string name="status_on_alone">On. Install zerotap to give this phone tasks.</string>
+    <string name="open_zerotap">Open zerotap</string>
+    <string name="install_zerotap">Install zerotap</string>
+    <string name="tools_title">Tools</string>
+    <string name="tools_about">What AI can do on this phone</string>
+    <string name="tools_count">%1$d of %2$d</string>
+    <string name="tools_about_sheet">AI can use the tools that are on. Some need a permission first.</string>
+    <string name="tools_screen">Screen and apps</string>
+    <string name="tools_device">Device settings</string>
+    <string name="permissions_title">Permissions</string>
+    <string name="permission_location">Location</string>
+    <string name="permission_location_about">Location, Wi-Fi name, Bluetooth</string>
+    <string name="permission_contacts">Contacts</string>
+    <string name="permission_contacts_about">Search contacts</string>
+    <string name="permission_sms">SMS</string>
+    <string name="permission_sms_about">Send text messages</string>
+    <string name="permission_calls">Phone calls</string>
+    <string name="permission_calls_about">Make calls</string>
+    <string name="permission_screen">Screen settings</string>
+    <string name="permission_screen_about">Brightness, timeout, rotation</string>
+    <string name="permission_dnd">Do Not Disturb</string>
+    <string name="permission_dnd_about">Turn it on and off</string>
+    <string name="permission_denied">%1$s: permission not granted</string>
+    <string name="advanced_title">Advanced</string>
+    <string name="screen_reading_title">Screen reading depth</string>
+    <string name="screen_reading_description">How deep zerotap agent reads each app\'s layout. Higher values reach elements in complex apps such as ChatGPT. Default: %1$d.</string>
+    <string name="version">Version %1$s (%2$d)</string>
+
+    <!-- MCP server -->
+    <string name="mcp_title">MCP server</string>
+    <string name="mcp_about">Lets other AI apps control this phone over Wi-Fi</string>
+    <string name="mcp_starting">Starting</string>
+    <string name="mcp_running">Running, %1$d tools available</string>
+    <string name="mcp_address">Server address</string>
+    <string name="mcp_no_address">Not available. Connect to Wi-Fi.</string>
+    <string name="mcp_token">Access token</string>
+    <string name="mcp_show_token">Show token</string>
+    <string name="mcp_hide_token">Hide token</string>
+    <string name="mcp_new_token">Create a new token</string>
+    <string name="mcp_new_token_title">Create a new access token?</string>
+    <string name="mcp_new_token_about">Connected AI apps will lose access until you give them the new token.</string>
+    <string name="mcp_new_token_confirm">Create</string>
+    <string name="mcp_notifications_title">Allow notifications?</string>
+    <string name="mcp_notifications_about">The MCP server runs in the background and needs a notification to stay active.</string>
+    <string name="mcp_notifications_allow">Allow</string>
+    <string name="mcp_guide">Connect an AI app</string>
+    <string name="mcp_guide_about">Claude Code, Claude Desktop, OpenClaw</string>
+    <string name="mcp_guide_code">Claude Code</string>
+    <string name="mcp_guide_code_about">Run in your terminal</string>
+    <string name="mcp_guide_desktop">Claude Desktop, OpenClaw</string>
+    <string name="mcp_guide_desktop_about">Add to mcpServers in the config file</string>
+</resources>

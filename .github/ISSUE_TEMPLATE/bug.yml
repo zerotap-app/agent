@@ -1,0 +1,39 @@
+name: Bug
+description: Something does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: Please leave out private things such as names, messages and your access token.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it ourselves?
+      placeholder: The app that was open, and the tool or task you used
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: Pixel 8, Android 16
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of zerotap agent
+      description: At the bottom of the app's main screen
+    validations:
+      required: true
+  - type: dropdown
+    id: used
+    attributes:
+      label: Used with
+      options: [zerotap, An MCP client]
+    validations:
+      required: true
